@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Contact data
+contacts.json
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
